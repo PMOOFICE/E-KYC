@@ -23,8 +23,13 @@ public class AadhaarDetailsRepository {
         dto.setExtractedName(rs.getString("extracted_name"));
         dto.setExtractedDob(rs.getString("extracted_dob"));
         dto.setExtractedGender(rs.getString("extracted_gender"));
+<<<<<<< HEAD
         dto.setAadhaarNumber(rs.getString("aadhaar_number"));
         dto.setPhotoPath(rs.getString("photo_path"));  // ⬅️ NEW
+=======
+        dto.setExtractedFatherName(rs.getString("extracted_father_name"));
+        dto.setAadhaarNumber(rs.getString("aadhaar_number"));
+>>>>>>> df9b8c1f08825dfbc4cb4124ddca3d0982c91723
         return dto;
     };
 
@@ -38,14 +43,23 @@ public class AadhaarDetailsRepository {
         String sql = """
             INSERT INTO aadhaar_details
                 (user_id, extracted_name, extracted_dob, extracted_gender,
+<<<<<<< HEAD
                  aadhaar_number, photo_path)
+=======
+                 extracted_father_name, aadhaar_number)
+>>>>>>> df9b8c1f08825dfbc4cb4124ddca3d0982c91723
             VALUES (?, ?, ?, ?, ?, ?)
             ON DUPLICATE KEY UPDATE
                 extracted_name = VALUES(extracted_name),
                 extracted_dob = VALUES(extracted_dob),
                 extracted_gender = VALUES(extracted_gender),
+<<<<<<< HEAD
                 aadhaar_number = VALUES(aadhaar_number),
                 photo_path = VALUES(photo_path),
+=======
+                extracted_father_name = VALUES(extracted_father_name),
+                aadhaar_number = VALUES(aadhaar_number),
+>>>>>>> df9b8c1f08825dfbc4cb4124ddca3d0982c91723
                 updated_at = CURRENT_TIMESTAMP
             """;
 
@@ -54,8 +68,13 @@ public class AadhaarDetailsRepository {
                 dto.getExtractedName(),
                 dto.getExtractedDob(),
                 dto.getExtractedGender(),
+<<<<<<< HEAD
                 dto.getAadhaarNumber(),
                 dto.getPhotoPath()
+=======
+                dto.getExtractedFatherName(),
+                dto.getAadhaarNumber()
+>>>>>>> df9b8c1f08825dfbc4cb4124ddca3d0982c91723
         );
     }
 }

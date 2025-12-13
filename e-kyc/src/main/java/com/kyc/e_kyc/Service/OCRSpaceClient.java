@@ -87,7 +87,10 @@ public class OCRSpaceClient {
             response.setDocumentType(docType);
 
             switch (docType) {
+<<<<<<< HEAD
 
+=======
+>>>>>>> df9b8c1f08825dfbc4cb4124ddca3d0982c91723
                 case PAN:
                     response.setDetails(parser.parsePanDetails(parsedText));
                     break;
@@ -96,16 +99,22 @@ public class OCRSpaceClient {
                     response.setDetails(parser.parseAadhaarDetails(parsedText));
                     break;
 
+<<<<<<< HEAD
                 case SELFIE:
                     // 🔥 Selfie has no OCR data → skip parsing
                     response.setDetails(null);
                     break;
 
+=======
+>>>>>>> df9b8c1f08825dfbc4cb4124ddca3d0982c91723
                 default:
                     throw new IllegalArgumentException("Unknown document type!");
             }
 
+<<<<<<< HEAD
 
+=======
+>>>>>>> df9b8c1f08825dfbc4cb4124ddca3d0982c91723
             return response;
 
         } catch (Exception e) {

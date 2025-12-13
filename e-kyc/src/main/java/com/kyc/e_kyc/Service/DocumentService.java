@@ -44,7 +44,10 @@ public class DocumentService {
             String extractedFace = faceExtractorService.extractFace(savedFile, faceOutput);
             extractedData.setPhotoUrl(extractedFace);
         }
+<<<<<<< HEAD
       //  System.out.println(ext);
+=======
+>>>>>>> df9b8c1f08825dfbc4cb4124ddca3d0982c91723
 
         // 4️⃣ Save extracted details into DB
         try {
@@ -60,8 +63,13 @@ public class DocumentService {
                         dto.setExtractedName(src.getName());
                         dto.setExtractedDob(src.getDob());
                         dto.setExtractedGender(src.getGender());
+<<<<<<< HEAD
                         dto.setAadhaarNumber(src.getAadhaarNumber());
                         dto.setPhotoPath(extractedData.getPhotoUrl()); // 🆕 Save Image Path
+=======
+                       // dto.setExtractedFatherName(src.getFatherName());
+                        dto.setAadhaarNumber(src.getAadhaarNumber());
+>>>>>>> df9b8c1f08825dfbc4cb4124ddca3d0982c91723
 
                         kycDetailsService.saveOrUpdateAadhaarDetails(dto);
                     }
@@ -73,14 +81,22 @@ public class DocumentService {
                         dto.setUserId(userId);
                         dto.setExtractedName(src.getName());
                         dto.setExtractedDob(src.getDob());
+<<<<<<< HEAD
                         dto.setPanNumber(src.getPanNumber());
                         dto.setExtractedFatherName(src.getFatherName());
                         dto.setPhotoPath(extractedData.getPhotoUrl()); // 🆕 Save Image Path
+=======
+                        dto.setExtractedFatherName(src.getFatherName());
+                        dto.setPanNumber(src.getPanNumber());
+>>>>>>> df9b8c1f08825dfbc4cb4124ddca3d0982c91723
 
                         kycDetailsService.saveOrUpdatePanDetails(dto);
                     }
                 }
+<<<<<<< HEAD
 
+=======
+>>>>>>> df9b8c1f08825dfbc4cb4124ddca3d0982c91723
             }
         } catch (Exception e) {
             e.printStackTrace();

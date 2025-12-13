@@ -11,5 +11,8 @@ public class AadhaarDetailsDto {
     private String extractedGender;
     private String extractedFatherName;
     private String aadhaarNumber;
+<<<<<<< HEAD
     private String photoPath;
+=======
+>>>>>>> df9b8c1f08825dfbc4cb4124ddca3d0982c91723
 }

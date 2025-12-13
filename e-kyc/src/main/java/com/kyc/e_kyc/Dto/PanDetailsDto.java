@@ -10,5 +10,8 @@ public class PanDetailsDto {
     private String extractedFatherName;
     private String panNumber;
     private String extractedDob;
+<<<<<<< HEAD
     private String photoPath;
+=======
+>>>>>>> df9b8c1f08825dfbc4cb4124ddca3d0982c91723
 }
